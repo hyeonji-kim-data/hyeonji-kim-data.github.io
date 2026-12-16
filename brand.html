@@ -149,21 +149,22 @@
 <!-- ================= 제목 영역 ================= -->
 <section class="title"><div class="wrap">
   <a class="back" href="index.html">← All projects</a>
-  <h1>Assessing Park Satisfaction through Data Integration and Correlation Analysis in R</h1>
-  <p class="summary">Combined three public datasets covering Seoul’s 25 districts to test whether greater park area per capita is associated with higher satisfaction with urban green spaces. Found no meaningful relationship in any of the four years analyzed.</p>
+  <h1>Measuring Weekly Brand Conversion around Black Frinday with Linear Mixed-Effects Models</h1>
+  <p class="summary">Tracks 85 cosmetics brands over 20 weeks to examine how conversion rates changed around Black Friday and how they differed across brands. For a typical brand, the conversion rate was 2.9 percentage points higher in the week before Black Friday than in a regular week (5.8% vs. 8.7%). About three-quarters of the differences in conversion rates were explained by differences between brands rather than changes over time within each brand.</p>
 
   <div class="meta">
-    <span><b>Date</b>2022 (Updated 2026)</span>
-    <span><b>Type</b>Course project (individual)</span>
+    <span><b>Date</b>Dec 2026</span>
+    <span><b>Type</b>Personal Project</span>
     <span><b>Role</b>Data integration, statistical analysis, visualization</span>
   </div>
 
   <!-- 사용 도구 (민트 배경) -->
   <div class="badges">
-    <span class="badge">R</span>
-    <span class="badge">dplyr</span>
-    <span class="badge">tidyr</span>
-    <span class="badge">ggplot2</span>
+    <span class="badge">SQL (BigQuery)</span>
+    <span class="badge">Python</span>
+    <span class="badge">statsmodels</span>
+    <span class="badge">pandas</span>
+    <span class="badge">matplotlib</span>
   </div>
   <!-- 사용 방법·모델 (테두리만) -->
   <div class="badges">
@@ -193,15 +194,14 @@
       <h2><span>01</span>Figure</h2>
       <figure>
         <img src="images/green-rank-2021.png" alt="Park area rank and green-space satisfaction rank for Seoul's 25 districts in 2021">
-        <figcaption>Each district's rank in park area per person (blue) and in green-space satisfaction (orange) in 2021. Jongno-gu ranked 1st in park area but 21st in satisfaction.</figcaption>
+        <figcaption>Weekly view-to-purchase conversion across all 85 brands. The overall conversion rate reached 11.25% in the week before Black Friday (the week of November 18, 2019). During that same week, 46 of the 85 brands also recorded their highest conversion rates.</figcaption>
       </figure>
     </section>
 
     <!-- 2. Goal -->
     <section id="goal">
       <h2><span>02</span>Goal</h2>
-      <p>Korean law sets a standard of 6 m² of urban parkland per person, and park policy is often evaluated based on the amount of parkland available in each district. However, more parkland does not necessarily mean greater resident satisfaction with green spaces. Using public data from Seoul’s 25 districts from 2021 to 2024, this project asked:
-        <li>Did resident satisfaction increase in districts where parkland area grew?</li>
+      <p>Conversion rate, the percentage of users who buy a product after viewing it, is an important measure for online stores. However, looking only at the overall rate can miss two important details: how conversion rates vary across brands and whether a seasonal increase is seen across many brands or driven by just a few.</li>
       </ul>
     </section>
 
