@@ -202,7 +202,10 @@
     <section id="goal">
       <h2><span>02</span>Goal</h2>
       <p>Conversion rate, the percentage of users who buy a product after viewing it, is an important measure for online stores. However, looking only at the overall rate can miss two important details: how conversion rates vary across brands and whether a seasonal increase is seen across many brands or driven by just a few.
-        </li>ㅇㅇㅇㅇ</li>
+      </ul>  
+        </li>How much higher were conversion rates in the week before Black Friday and during Black Friday week compared with a regular week?</li>
+        </li>How much of the variation in conversion rates comes from differences between brands rather than changes over time within each brand?</li>
+        </li>Do brands follow different conversion trends over time?</li>
       </ul>
     </section>
 
@@ -210,9 +213,8 @@
     <section id="method">
       <h2><span>03</span>Methodology &amp; Summary</h2>
       <ul>
-        <li><b>Background:</b> First planned in a 2022 course with 2021 data, then rebuilt in R for 2021–2024.</li>
-        <li><b>Data:</b> Three public datasets from the Seoul Open Data Plaza: park area, park area per person and a resident satisfaction survey.</li>
-        <li><b>Data integration:</b> The three tables had different layouts and multi-row headers. I wrote a reusable R function to reshape each table into a consistent format, with one row per district and year. I then joined them into a single dataset covering 25 districts over four years and verified that all districts were represented in every year.</li>
+        <li><b>Data:</b> E-commerce Events History in Cosmetics Shop (Kaggle, October 2019–February 2020), covering 20.7 million events from 1.64 million users. After removing 1.1 million duplicate records and 124 records with invalid negative prices, 19.6 million events remained.</li>
+        <li><b>Brand-week Panel:</b> In BigQuery, I organized the data into a table with one row for each brand in each week. For every row, I counted the users who viewed the brand and those who made a purchase from it during the same week. To ensure reliable weekly rates, I included only 85 brands with complete data for all 20 weeks and at least 100 viewers each week, resulting in 1,700 brand-week records.</li>
         <li><b>Measures:</b> Park area per capita (m²) assessed against the 6 m² standard, and the percentage of residents who were somewhat or very satisfied with green spaces.</li>
         <li><b>Analysis:</b> Examined the relationship between park area per person and resident satisfaction in each year, using a method less affected by extreme values in districts such as Jongno-gu. Also compared changes in park area and satisfaction from 2021 to 2024.</li>
       </ul>
