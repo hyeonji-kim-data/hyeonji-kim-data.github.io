@@ -222,47 +222,51 @@
       </ul>
     </section>
 
+    
     <!-- 4. Results -->
     <section id="results">
       <h2><span>04</span>Results</h2>
       <div class="numbers">
-        <div><strong>4 of 4 years</strong><span>No significant relationship (p &gt; 0.3)</span></div>
-        <div><strong>8 of 25</strong><span>Districts below 6 m² per person (2021)</span></div>
-        <div><strong>1st → 21st</strong><span>Jongno-gu: park area vs. satisfaction rank (2021)</span></div>
+        <div><strong>+2.2 to +3.4 pp</strong><span>Estimated increase in conversion in the week before Black Friday across all 6 categories</span></div>
+        <div><strong>0 of 15</strong><span>Category pairs with statistically significant differences in the increase after Holm adjustment</span></div>
+        <div><strong>7.8% → 4.8%</strong><span>Nail art &amp; decor: estimated usual conversion before and after accounting for price</span></div>
       </div>
       <div class="table-scroll">
         <table>
-          <thead><tr><th>Year</th><th>Spearman rho</th><th>p-value</th><th>Mean satisfaction</th></tr></thead>
+          <thead><tr><th>Category</th><th>Brands</th><th>Usual conversion</th><th>Increase before Black Friday</th><th>95% CI of the increase</th></tr></thead>
           <tbody>
-            <tr><td>2021</td><td>0.02</td><td>0.94</td><td>45.9%</td></tr>
-            <tr><td>2022</td><td>−0.00</td><td>0.99</td><td>45.9%</td></tr>
-            <tr><td>2023</td><td>−0.02</td><td>0.92</td><td>51.6%</td></tr>
-            <tr><td>2024</td><td>0.21</td><td>0.31</td><td>55.0%</td></tr>
+            <tr><td>Nail polish &amp; gel</td><td>19</td><td>6.3%</td><td>+2.8 pp</td><td>1.6 to 4.1</td></tr>
+            <tr><td>Tools &amp; supplies</td><td>18</td><td>6.1%</td><td>+3.3 pp</td><td>2.0 to 4.8</td></tr>
+            <tr><td>Skin care &amp; makeup</td><td>12</td><td>5.3%</td><td>+2.9 pp</td><td>1.6 to 4.4</td></tr>
+            <tr><td>Brows, lashes &amp; waxing</td><td>10</td><td>6.7%</td><td>+3.0 pp</td><td>1.4 to 5.0</td></tr>
+            <tr><td>Hair care &amp; color</td><td>10</td><td>4.3%</td><td>+3.4 pp</td><td>2.1 to 5.0</td></tr>
+            <tr><td>Nail art &amp; decor</td><td>7</td><td>4.8%</td><td>+2.2 pp</td><td>0.7 to 4.1</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="guide">Spearman’s ρ (rho) shows the strength and direction of the rank-based relationship (−1 to 1; values near 0 indicate a weak relationship). The p-value indicates how compatible the observed result is with the assumption of no relationship; p < 0.05 suggests that the observed relationship is statistically significant.</p>
+      <p class="guide">Values represent estimates for brands of average size and price within each category, after accounting for brand size and price. Usual conversion is the estimated share of viewers who purchased from a brand during a regular week. The increase represents the estimated difference in conversion between a regular week and the week before Black Friday, measured in percentage points (pp). The 95% confidence interval (CI) indicates the range of values compatible with the data under the model; intervals entirely above zero suggest a positive increase. The p-value measures how compatible the observed result is with the null hypothesis of no difference. A p-value below 0.05 is commonly used as a threshold for statistical significance.</p>
       <figure>
-        <img src="images/green-scatter-by-year.png" alt="Scatter plots of park area per person and satisfaction for each year from 2021 to 2024">
-        <figcaption>Park area per person vs. satisfaction for each year. The points show no consistent pattern in any year.</figcaption>
+        <img src="images/category-rise-before-black-friday.png" alt="Estimated increase in conversion in the week before Black Friday across six product categories, before and after accounting for brand size and price, with 95% confidence intervals">
+        <figcaption>Estimated increase in conversion in the week before Black Friday by category, before (light) and after (dark) accounting for brand size and price. Error bars represent 95% confidence intervals. All intervals are above zero and overlap substantially.</figcaption>
       </figure>
       <ul>
-        <li><b>Larger park area did not mean higher satisfaction.</b> The relationship was weak in every year (Spearman’s ρ: −0.02 to 0.21), with no statistically significant correlation.</li>
-        <li><b>Meeting the 6 m² standard did not mean higher satisfaction.</b> The 8 districts below the standard had nearly the same satisfaction rate as the others (46.3% vs. 45.8% in 2021).</li>
-        <li><b>The district with the largest park area was not the most satisfied.</b> Jongno-gu ranked 1st in park area every year, but ranked 21st, 13th, 23rd, and 2nd in satisfaction.(2021-2024)</li>
-        <li><b>Satisfaction increased even as park area remained nearly unchanged.</b> From 2021 to 2024, satisfaction rose by 9.1 percentage points, while park area per person increased by only 0.21 m².</li>
+        <li><b>Conversion was estimated to be higher in the week before Black Friday across all six categories.</b> All six categories showed a positive estimated increase, ranging from +2.2 to +3.4 pp. Conversion reached its highest level in the week of November 18, 2019, across all six categories.</li>
+        <li><b>The estimated increase did not show statistically significant differences across categories.</b> The overall test found insufficient evidence of differences between categories (p = 0.58), and none of the 15 pairwise comparisons remained statistically significant after Holm adjustment. The results were similar when the two nail categories were combined (p = 0.59) and when each week was allowed to have its own effect (p = 0.68).</li>
+        <li><b>Differences in usual conversion across categories were partly associated with price.</b> Higher-priced brands tended to have lower usual conversion, while brand size showed no clear relationship with conversion. After accounting for price, the estimated usual conversion for Nail art &amp; decor decreased from 7.8% to 4.8%, while Tools &amp; supplies increased from 4.4% to 6.1%.</li>
+        <li><b>No statistically significant pairwise differences in usual conversion remained after accounting for price.</b> Hair care &amp; color showed lower estimated conversion than some other categories (unadjusted p-values ranged from 0.009 to 0.018), but none of the 15 pairwise comparisons remained statistically significant after Holm adjustment.</li>
       </ul>
     </section>
-
+    
     <!-- 5. From Analysis to Decision -->
     <section id="decision">
       <h2><span>05</span>From Analysis to Decision</h2>
       <ul>
-        <li><b>Don't treat the 6 m² standard as the only measure of success.</b> Park area per person was not strongly associated with resident satisfaction, so park planners should not rely on it as their main measure of success.</li>
-        <li><b>Consider what park area figures leave out.</b> Planning should also account for how close parks are to people's homes, how easy they are to access and use, and how well they are maintained.</li>
-        <li><b>Limitations:</b> The analysis covered only 25 districts, making it difficult to detect weak relationships. District-level averages also hide differences across neighborhoods. Future research could examine smaller areas and include accessibility measures, such as walking distance to the nearest park.</li>
+        <li><b>Consider store-wide planning for the week before Black Friday.</b> The estimated increase was positive and similar in size across all six categories. This suggests that campaign and inventory planning could consider store-wide demand patterns rather than focusing on a particular category. Checking whether a similar pattern appears in other years would help assess how consistently this finding holds.</li>
+        <li><b>Account for price when comparing category performance.</b> Differences in usual conversion may partly reflect differences in price rather than category alone. Comparing categories at similar price levels can provide a more balanced view of their conversion performance.</li>
+        <li><b>Limitations:</b> Category assignments were partly based on judgment, and each category included only 7–19 brands, resulting in relatively wide confidence intervals. The lack of statistically significant differences does not establish that categories perform identically; it means the analysis did not provide sufficient evidence to distinguish them. The model also approximates conversion on the log-odds scale rather than directly modeling purchase counts. A binomial mixed-effects model could provide a more direct approach. In addition, the dataset did not include discount or promotion information, so the analysis cannot identify what drove the increase in conversion. Future work could use a binomial mixed-effects model, incorporate promotion data, and examine additional seasons.</li>
       </ul>
     </section>
+
 
     <!-- 6. Code -->
     <section id="code">
