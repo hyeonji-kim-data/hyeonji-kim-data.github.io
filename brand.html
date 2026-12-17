@@ -12,7 +12,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <!-- 프로젝트마다 바꾸기: 브라우저 탭에 보이는 제목 -->
-  <title>Assessing Park Satisfaction through Data Integration and Correlation Analysis in R | Hyeonji Kim</title>
+  <title>Comparing Black Friday Conversion Rates Across Product Categories with Linear Mixed-Effects Models | Hyeonji Kim</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <style>
     /* =========================================================
@@ -149,8 +149,8 @@
 <!-- ================= 제목 영역 ================= -->
 <section class="title"><div class="wrap">
   <a class="back" href="index.html">← All projects</a>
-  <h1>Measuring Weekly Brand Conversion around Black Friday with Linear Mixed-Effects Models</h1>
-  <p class="summary">Tracks 85 cosmetics brands over 20 weeks to examine how conversion rates changed around Black Friday and how they differed across brands. For a typical brand, the conversion rate was 2.9 percentage points higher in the week before Black Friday than in a regular week (5.8% vs. 8.7%).</p>
+  <h1>Comparing Black Friday Conversion Rates Across Product Categories with Linear Mixed-Effects Models</h1>
+  <p class="summary">Compared conversion rates across six product categories at an online cosmetics store during the week before Black Friday. Conversion rates were higher than usual in every category, increasing by approximately 2 to 3.5 percentage points. The size of the increase was similar across categories, with no clear differences between them.</p>
 
   <div class="meta">
     <span><b>Date</b>Dec 2026</span>
@@ -168,7 +168,7 @@
   </div>
   <!-- 사용 방법·모델 (테두리만) -->
   <div class="badges">
-    <span class="badge method">Spearman correlation</span>
+    <span class="badge method">Linear Mixed-effects model</span>
   </div>
 </div></section>
 
@@ -194,18 +194,18 @@
       <h2><span>01</span>Figure</h2>
       <figure>
         <img src="images/green-rank-2021.png" alt="Park area rank and green-space satisfaction rank for Seoul's 25 districts in 2021">
-        <figcaption>Weekly view-to-purchase conversion across all 85 brands. The overall conversion rate reached 11.25% in the week before Black Friday (the week of November 18, 2019). During that same week, 46 of the 85 brands also recorded their highest conversion rates.</figcaption>
+        <figcaption>Increase in conversion rates across product categories during the week before Black Friday. Light bars show estimates before adjusting for brand size and price, while dark bars show estimates after the adjustment. Error bars represent 95% confidence intervals. All intervals are above zero and overlap considerably.</figcaption>
       </figure>
     </section>
 
     <!-- 2. Goal -->
     <section id="goal">
       <h2><span>02</span>Goal</h2>
-      <p>Conversion rate, the percentage of users who buy a product after viewing it, is an important measure for online stores. However, looking only at the overall rate can miss two important details: how conversion rates vary across brands and whether a seasonal increase is seen across many brands or driven by just a few.</p>
+      <p>Conversion rate, the percentage of users who buy a product after viewing it, is an important measure for online stores. An earlier analysis of this store's data showed that the conversion rate was highest in the week before Black Friday. This project examines whether the increase was concentrated in a few product categories or was seen across all of them.</p>
       </ul>  
-        <li>How much higher were conversion rates in the week before Black Friday and during Black Friday week compared with a regular week?</li>
-        <li>How much of the variation in conversion rates comes from differences between brands rather than changes over time within each brand?</li>
-        <li>Do brands follow different conversion trends over time?</li>
+        <li>Do product categories differ in their usual conversion rates?</li>
+        <li>Did conversion rates increase by different amounts across product categories in the week before Black Friday?</li>
+        <li>If differences exist between categories, can brand size or price explain them instead?</li>
       </ul>
     </section>
 
