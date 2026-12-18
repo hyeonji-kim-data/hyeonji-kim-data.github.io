@@ -202,7 +202,7 @@
     <section id="goal">
       <h2><span>02</span>Goal</h2>
       <p>Conversion rate, the percentage of users who buy a product after viewing it, is an important measure for online stores. An earlier analysis of this store's data showed that the conversion rate was highest in the week before Black Friday. This project examines whether the increase was concentrated in a few product categories or was seen across all of them.</p>
-      </ul>  
+      <ul>  
         <li>Do product categories differ in their usual conversion rates?</li>
         <li>Did conversion rates increase by different amounts across product categories in the week before Black Friday?</li>
         <li>If differences exist between categories, can brand size or price explain them instead?</li>
@@ -215,7 +215,7 @@
       <ul>
         <li><b>Data:</b> E-commerce Events History in Cosmetics Shop (Kaggle, October 2019–February 2020), covering 20.7 million events from 1.64 million users. After removing duplicate records and those with negative prices, 19.6 million of the original 20.7 million records remained.</li>
         <li><b>Grouping brands into categories:</b> In BigQuery, the data was organized into a table with one row for each brand in each week. For each row, the number of users who viewed the brand and those who purchased from it in the same week was counted. To ensure reliable weekly rates, only 85 brands with complete data for all 20 weeks and at least 100 viewers each week were included, resulting in 1,700 brand-week records.</li>
-        <li><b>Model:</b> Because each brand was observed 20 times, a linear mixed-effects model was used to distinguish patterns shared across brands (such as the week before Black Friday) from brand-specific differences (each brand's usual conversion rate and trend).The model was built in three steps: (C0) examining differences across categories; (C1) allowing the pre-Black Friday increase to vary by category; and (C2) adding brand size and price to assess whether category differences remained after accounting for them.</li>
+        <li><b>Model:</b> Because each brand was observed 20 times, a linear mixed-effects model was used to distinguish patterns shared across brands (such as the week before Black Friday) from brand-specific differences (each brand's usual conversion rate and trend). The model was built in three steps: (C0) examining differences across categories; (C1) allowing the pre-Black Friday increase to vary by category; and (C2) adding brand size and price to assess whether category differences remained after accounting for them.</li>
         <li><b>Testing:</b> First tested whether the pre-Black Friday increase differed across categories. Then compared all pairs of categories (15 pairs) on both their usual conversion rates and pre-Black Friday increases. Because testing multiple pairs increases the chance of finding statistically significant differences by chance, the Holm adjustment was applied to control for this.</li>
         <li><b>Checking the results:</b> Repeated the analysis with different choices to see if the conclusions hold: merging the two nail categories, using a simpler model in which brands differ only in their usual level, leaving out 14 unusual weeks (traffic spikes or no purchases), and letting every week have its own effect instead of assuming a steady trend over time.</li>
       </ul>
@@ -232,18 +232,18 @@
       </div>
       <div class="table-scroll">
         <table>
-          <thead><tr><th>Category</th><th>Brands</th><th>Usual conversion</th><th>Increase before Black Friday</th><th>95% CI of the increase</th></tr></thead>
+          <thead><tr><th>Category</th><th>Brands</th><th>Usual conversion</th><th>Increase before Black Friday, pp (95% CI)</th></tr></thead>
           <tbody>
-            <tr><td>Nail polish &amp; gel</td><td>19</td><td>6.3%</td><td>+2.8 pp</td><td>1.6 to 4.1</td></tr>
-            <tr><td>Tools &amp; supplies</td><td>18</td><td>6.1%</td><td>+3.3 pp</td><td>2.0 to 4.8</td></tr>
-            <tr><td>Skin care &amp; makeup</td><td>12</td><td>5.3%</td><td>+2.9 pp</td><td>1.6 to 4.4</td></tr>
-            <tr><td>Brows, lashes &amp; waxing</td><td>10</td><td>6.7%</td><td>+3.0 pp</td><td>1.4 to 5.0</td></tr>
-            <tr><td>Hair care &amp; color</td><td>10</td><td>4.3%</td><td>+3.4 pp</td><td>2.1 to 5.0</td></tr>
-            <tr><td>Nail art &amp; decor</td><td>7</td><td>4.8%</td><td>+2.2 pp</td><td>0.7 to 4.1</td></tr>
-          </tbody>
+                <tr><td>Nail polish &amp; gel</td><td>19</td><td>6.3%</td><td>+2.8 (+1.6 to +4.2)</td></tr>
+                <tr><td>Tools &amp; supplies</td><td>18</td><td>6.1%</td><td>+3.3 (+2.0 to +5.0)</td></tr>
+                <tr><td>Skin care &amp; makeup</td><td>12</td><td>5.3%</td><td>+2.9 (+1.5 to +4.6)</td></tr>
+                <tr><td>Brows, lashes &amp; waxing</td><td>10</td><td>6.7%</td><td>+3.0 (+1.4 to +5.1)</td></tr>
+                <tr><td>Hair care &amp; color</td><td>10</td><td>4.3%</td><td>+3.4 (+2.0 to +5.2)</td></tr>
+                <tr><td>Nail art &amp; decor</td><td>7</td><td>4.8%</td><td>+2.2 (+0.7 to +4.3)</td></tr>
+            </tbody>
         </table>
       </div>
-      <p class="guide">Estimates are for a brand of average size and price. The increase is measured against a regular week in percentage points (pp). A 95% confidence interval (CI) entirely above zero suggests a positive increase,<br>while p &lt; 0.05 indicates statistical significance.</p>
+      <p class="guide">Estimates are for a brand with average size and price; the increase is in percentage points (pp) relative to a regular week.<br>95% CIs were estimated using 10,000 simulations; an interval entirely above zero suggests a positive increase.</p>
       <figure>
         <img src="images/fig2_weekly_conversion_by_category.png" alt="Weekly conversion for each product category from October 2019 to February 2020, peaking in the week before Black Friday">
         <figcaption>Weekly conversion by category, with brands pooled. The dashed line marks the week before Black Friday, and the dotted line marks Black Friday week. Every category, including "Other," reached its highest conversion rate in the week before Black Friday.</figcaption>
@@ -251,7 +251,7 @@
       <ul>
         <li><b>Conversion was estimated to be higher in the week before Black Friday across all six categories.</b> All six categories showed a positive estimated increase, ranging from +2.2 to +3.4 pp. Conversion reached its highest level in the week of November 18, 2019, across all six categories.</li>
         <li><b>The estimated increase did not show statistically significant differences across categories.</b> The overall test found insufficient evidence of differences between categories (p = 0.58), and none of the 15 pairwise comparisons remained statistically significant after Holm adjustment. The results were similar when the two nail categories were combined (p = 0.59) and when each week was allowed to have its own effect (p = 0.68).</li>
-        <li><b>Differences in usual conversion across categories were partly associated with price.</b> Higher-priced brands tended to have lower usual conversion, while brand size showed no clear relationship with conversion. After accounting for price, the estimated usual conversion for Nail art &amp; decor decreased from 7.8% to 4.8%, while Tools &amp; supplies increased from 4.4% to 6.1%.</li>
+        <li><b>Differences in usual conversion across categories were partly associated with price.</b> In weeks other than the one before Black Friday, a brand with twice the price had approximately 0.74 times the odds of conversion (95% CI: 0.70to0.80), while brand size showed no clear relationship with conversion. After accounting for price, the estimated usual conversion for Nail art &amp; decor decreased from 7.8% to 4.8%, while Tools &amp; supplies increased from 4.4% to 6.1%.</li>
         <li><b>After accounting for price, no pair of categories differed significantly in usual conversion.</b> Hair care & color had lower estimated conversion than some other categories (unadjusted p-values: 0.009–0.018), but these differences were no longer statistically significant after Holm adjustment across the 15 pairwise comparisons.</li>
       </ul>
     </section>
